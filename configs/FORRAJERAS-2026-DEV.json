@@ -14,15 +14,13 @@
     "url": "https://telemetria.vendomas.store/api/v1/"
   },
   "novedades": {
-    "id": "2026-10-contacto-clima-foto",
+    "id": "2026-11-ordenes-de-compra",
     "titulo": "Novedades",
     "items": [
-      "Contacto: los teléfonos de la empresa en el inicio y en el menú, para llamar o escribir por WhatsApp.",
-      "El clima de tu zona en el saludo del inicio, con el pronóstico extendido.",
-      "Tu foto en el perfil, desde la cámara o la galería.",
-      "Cuenta corriente: filtros TODOS, A VENCER y VENCIDOS en los movimientos.",
-      "Pedidos: stock actual y disponible del artículo al cargar un renglón.",
-      "Portal web: la misma app en el navegador, con los PDF a la vista."
+      "Órdenes de Compra: cargá, consultá y anulá tus compras a proveedores; los importes los calcula el sistema.",
+      "Órdenes de Compra: el PDF de cada orden para ver y compartir, y el documento adjunto, como el remito del proveedor.",
+      "Órdenes de Compra: buscá por número o proveedor y filtrá por fechas, proveedor y estado.",
+      "Pedidos: al elegir el cliente se ve su categoría."
     ]
   }
 }
