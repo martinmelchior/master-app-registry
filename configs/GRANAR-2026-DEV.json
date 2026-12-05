@@ -8,5 +8,17 @@
   "telemetria": {
     "activa": true,
     "url": "https://telemetria.vendomas.store/api/v1/"
+  },
+  "novedades": {
+    "id": "2026-12-version-1-1-0",
+    "minVersionAndroid": "1.1.0",
+    "titulo": "Nueva versión de Granar",
+    "items": [
+      "Diseño nuevo: renovamos toda la app, con un inicio más claro, íconos de color y botones y avisos más fáciles de leer.",
+      "Cuenta corriente: filtrá tus movimientos por TODOS, A VENCER y VENCIDOS.",
+      "Granos: el resumen de tu cuenta granaria en PDF, para ver y compartir.",
+      "Contacto: llamá o escribí por WhatsApp a Granar desde la app.",
+      "Tu foto en el perfil, desde la cámara o la galería."
+    ]
   }
 }
